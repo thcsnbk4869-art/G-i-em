@@ -1,8 +1,8 @@
 const nameGirl = 'Em';
 const giftUrl = 'http://nodemy.vn';
 const eventName = 'Giáng Sinh Vui Vẻ';
-const titleCard = 'Tặng người vợ của anh';
-const contentCard = 'Chúc bé iu của anh 25/12 đầy niềm vui và những nụ cười. Anh chỉ muốn nói rằng em - Sa Huỳnh là người mà anh luôn để trong tim và nhớ thương. Mong điều đẹp nhất sẽ đến với em trong hôm nay và cả những ngày sau';
+const titleCard = 'Tặng người yêu của anh😘';
+const contentCard = 'Chúc bé iu của anh 25/12 đầy niềm vui và những nụ cười. Anh rất yêu em vô cùng❤️. Em là người vô cùng quan trọng đối với anh🥰. Mong điều đẹp nhất sẽ luôn đến với em và hai chúng ta sẽ đi cùng nhau đến cuối chân trời🥰😘';
 
 // phần dưới dành cho các bạn biết code, nếu muốn chỉnh ảnh đơn giản với base64
 // Cần hỗ trợ hãy liên hệ: 
